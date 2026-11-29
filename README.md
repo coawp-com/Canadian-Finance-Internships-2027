@@ -13,10 +13,10 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 2 | 0 |
-| [Investments & Asset Management](#investments--asset-management) | 16 | 2 |
+| [Investments & Asset Management](#investments--asset-management) | 16 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 110 | 11 |
-| [Corporate Finance](#corporate-finance) | 13 | 2 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 20 | 20 |
+| [Corporate Finance](#corporate-finance) | 13 | 1 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 20 | 19 |
 | [Risk & Compliance](#risk--compliance) | 26 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 10 | 1 |
 
