@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**191 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**193 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -14,8 +14,8 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 2 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 15 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 106 | 6 |
-| [Corporate Finance](#corporate-finance) | 11 | 1 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 107 | 7 |
+| [Corporate Finance](#corporate-finance) | 12 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 20 | 19 |
 | [Risk & Compliance](#risk--compliance) | 26 | 4 |
 | [Actuarial & Insurance](#actuarial--insurance) | 10 | 1 |
@@ -69,10 +69,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>106 open roles</sub>
+<sub>107 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Valuation Product Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/f81d5d00-ef8b-4348-8009-6782f71d5dff?from=github-finance) |
 | **CN** | Canadian Property Tax, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/fe82147b-74b3-431a-9b79-ecacb1d3a1df?from=github-finance) |
 | ↳ | Customer Account Management, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/24ca526b-c692-43b1-a718-43049edca045?from=github-finance) |
 | ↳ | Receivables Management, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/f99e1105-ec9c-46de-b7b1-e0c2124d5dc1?from=github-finance) |
@@ -184,10 +185,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Corporate Finance
 
-<sub>11 open roles</sub>
+<sub>12 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Analyst – Capital Markets Treasury, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/b7a48ab4-d2e1-49a9-9ce6-c90ff51d27b3?from=github-finance) |
 | **BMW Group (BMW Canada)** | Controlling, Intern | Toronto, ON | — | Nov 24 | [Apply ↗](https://coawp.com/go/5bde9bb0-5afd-43bc-b577-144e37e73f07?from=github-finance) |
 | **Nutrien** | Potash Finance, Co-op | Saskatoon, SK | Summer 2027<br><sub>16 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/6f2fb816-a741-4b8f-90fa-d59ef048fd63?from=github-finance) |
 | **Grainger Canada** | Finance Analyst, Intern | Thornhill, ON | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/3b7f3537-bfa8-4bf5-a4a3-46f118e5e5a9?from=github-finance) |
@@ -216,13 +218,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Personal Banking Associate, Co-op | Coquitlam, BC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/7206db82-4e39-43ab-b978-0c36cca56748?from=github-finance) |
 | ↳ | Personal Banking Associate, Co-op | Vancouver, BC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/26b41485-598b-4ae3-ad1a-f38369a06dc6?from=github-finance) |
 | ↳ | Personal Banking Associate, Co-op | Victoria, BC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/9a12c7e4-37f9-472c-a7fe-b2d762ea8294?from=github-finance) |
-| **RBC** | Indigenous Student, Intern | Calgary, AB<br>Lethbridge, AB<br><sub>+4 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/6cd8d3c2-31e1-4756-bd47-c09e9a9adb8c?from=github-finance) |
-| ↳ | Indigenous Student, Intern | Moncton, NB<br>Fredericton, NB<br><sub>+10 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/11781e0f-ba50-469c-a2f3-6f4f70c7ea90?from=github-finance) |
+| **RBC** | Indigenous Student, Intern | Moncton, NB<br>Fredericton, NB<br><sub>+10 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/11781e0f-ba50-469c-a2f3-6f4f70c7ea90?from=github-finance) |
 | ↳ | Indigenous Student, Intern | Winnipeg, MB<br>Steinbach, MB<br><sub>+5 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/05935d9f-de9c-4d72-bf1d-ae40558bf53d?from=github-finance) |
 | ↳ | Indigenous Student, Intern | Charlottetown, PE<br>Prince Edward Island<br><sub>+1 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/c857aa2c-5c17-454a-965e-e5623791f543?from=github-finance) |
 | ↳ | Indigenous Student, Intern | Ottawa, ON<br>Barrie, ON<br><sub>+11 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/725fbb1b-5e98-4e7b-a145-ceb612de99b3?from=github-finance) |
 | ↳ | Indigenous Student, Intern | Regina, SK<br>Melfort, SK<br><sub>+6 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/024c5013-d5a6-4485-b5af-b6f1f9f16619?from=github-finance) |
 | ↳ | Indigenous Student, Intern | Newfoundland and Labrador<br>St. John's, NL<br><sub>+4 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/b6df5d4d-e49f-4b29-8c8a-b76bfede0e08?from=github-finance) |
+| ↳ | Indigenous Student, Intern | Calgary, AB<br>Lethbridge, AB<br><sub>+4 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/6cd8d3c2-31e1-4756-bd47-c09e9a9adb8c?from=github-finance) |
 | ↳ | Indigenous, Intern | Guelph, ON<br>Stratford, ON<br><sub>+13 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/1c723db6-8051-4308-87b1-bb575fa528e0?from=github-finance) |
 | ↳ | Indigenous, Intern | Nova Scotia<br>Truro, NS<br><sub>+8 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/d7e78d6a-ee23-4483-9bc0-5a647bea5330?from=github-finance) |
 | ↳ | Indigenous, Intern | Toronto, ON<br>Richmond Hill, ON<br><sub>+7 more</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/1c6cfb3d-21f2-4e5d-aecd-1e31df0c8241?from=github-finance) |
