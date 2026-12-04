@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**158 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**157 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 6 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 12 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 81 | 9 |
-| [Corporate Finance](#corporate-finance) | 14 | 4 |
+| [Corporate Finance](#corporate-finance) | 13 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 13 | 1 |
 | [Risk & Compliance](#risk--compliance) | 23 | 3 |
 | [Actuarial & Insurance](#actuarial--insurance) | 8 | 1 |
@@ -160,14 +160,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Corporate Finance
 
-<sub>14 open roles</sub>
+<sub>13 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Give and Go Prepared Foods** | Finance, Intern | Toronto, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/4f1eb712-a4cd-4cfb-b599-6bba15b2218b?from=github-finance) |
 | **BlackBerry** | FP&A, Intern | Waterloo, ON | Winter 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/81d89b9a-de44-4bc8-afef-eb89ed50a75a?from=github-finance) |
 | **Abbott** | Finance – Core Lab, Co-op | Mississauga, ON | 8 months | Dec 1 | [Apply ↗](https://coawp.com/go/2e8edc57-d3ff-4d99-8000-d86f7d7e0ed4?from=github-finance) |
-| **Bruce Power** | Business and Finance Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/355ea4d7-3a99-45b9-ad00-2136387bfc4b?from=github-finance) |
 | **BMW Group (BMW Canada)** | Controlling, Intern | Toronto, ON | — | Nov 24 | [Apply ↗](https://coawp.com/go/5bde9bb0-5afd-43bc-b577-144e37e73f07?from=github-finance) |
 | **Nutrien** | Potash Finance, Co-op | Saskatoon, SK | Summer 2027<br><sub>16 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/6f2fb816-a741-4b8f-90fa-d59ef048fd63?from=github-finance) |
 | **Grainger Canada** | Finance Analyst, Intern | Thornhill, ON | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/3b7f3537-bfa8-4bf5-a4a3-46f118e5e5a9?from=github-finance) |
