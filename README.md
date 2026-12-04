@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**154 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**155 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 5 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 12 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 81 | 9 |
-| [Corporate Finance](#corporate-finance) | 13 | 3 |
+| [Corporate Finance](#corporate-finance) | 14 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 13 | 1 |
 | [Risk & Compliance](#risk--compliance) | 21 | 3 |
 | [Actuarial & Insurance](#actuarial--insurance) | 8 | 1 |
@@ -159,10 +159,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Corporate Finance
 
-<sub>13 open roles</sub>
+<sub>14 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hammond Power Solutions** | Finance, Co-op | Guelph, ON | Winter 2027<br><sub>4 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/12bf0584-f968-4555-8934-e6cd45445cc6?from=github-finance) |
 | **Give and Go Prepared Foods** | Finance, Intern | Toronto, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/4f1eb712-a4cd-4cfb-b599-6bba15b2218b?from=github-finance) |
 | **BlackBerry** | FP&A, Intern | Waterloo, ON | Winter 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/81d89b9a-de44-4bc8-afef-eb89ed50a75a?from=github-finance) |
 | **Abbott** | Finance – Core Lab, Co-op | Mississauga, ON | 8 months | Dec 1 | [Apply ↗](https://coawp.com/go/2e8edc57-d3ff-4d99-8000-d86f7d7e0ed4?from=github-finance) |
