@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**201 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**202 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 6 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 14 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 103 | 11 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 104 | 12 |
 | [Corporate Finance](#corporate-finance) | 16 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 21 | 1 |
 | [Risk & Compliance](#risk--compliance) | 31 | 8 |
@@ -72,10 +72,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>103 open roles</sub>
+<sub>104 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Canfor** | Finance Analyst, Co-op | Vancouver, BC | — | Dec 3 | [Apply ↗](https://coawp.com/go/4c9a6639-f859-430e-8b39-edc156e9f5a0?from=github-finance) |
 | **Aecon** | Finance, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 18 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/61c58fe3-095a-4629-b386-83499c6ca18d?from=github-finance) |
 | **Nutrien** | Site Accounting, Co-op | Saskatoon, SK | Winter 2027<br><sub>12 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/34d18882-dcd9-4566-875e-abb647442f12?from=github-finance) |
 | **Welch LLP** | Accounting, Co-op | Ottawa, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/57eea398-c365-4ff4-b0ea-79c92686e966?from=github-finance) |
