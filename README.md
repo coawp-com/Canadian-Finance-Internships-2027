@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**151 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**150 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -11,7 +11,6 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 5 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 13 | 3 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 77 | 8 |
@@ -21,16 +20,6 @@ If this list helps, star it so you can find it again and other students can find
 | [Actuarial & Insurance](#actuarial--insurance) | 7 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
-
-## Quantitative Finance & Trading
-
-<sub>1 open role</sub>
-
-| Company | Role | Location | Term | Posted | |
-|:--|:--|:--|:--|:--|:--|
-| **Scotiabank** | Global Analytic Financial Engineering (GAFE), Intern | Toronto, ON | Summer 2027<br><sub>12 months</sub> | Nov 17 | [Apply ↗](https://coawp.com/go/f2c7c6f2-9cfd-4514-845b-f9e3b6a6ed12?from=github-finance) |
-
-<p align="right"><sub><a href="#canadian-finance-internships-2027">Back to top</a></sub></p>
 
 ## Investment Banking & Capital Markets
 
