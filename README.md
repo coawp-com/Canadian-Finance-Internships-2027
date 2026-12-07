@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 64 | 9 |
 | [Corporate Finance](#corporate-finance) | 12 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 1 | 0 |
-| [Risk & Compliance](#risk--compliance) | 18 | 2 |
+| [Risk & Compliance](#risk--compliance) | 18 | 3 |
 | [Actuarial & Insurance](#actuarial--insurance) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
@@ -160,13 +160,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **PCL Construction** | HSE, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/c027f6ed-745b-413b-8680-4954c47646d3?from=github-finance) |
 | **BFL Canada** | Compliance, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 3 | [Apply ↗](https://coawp.com/go/a70fe29b-ce28-4466-88c8-f5dc5db10b0a?from=github-finance) |
 | **Ontario Energy Board** | Natural Gas, Co-op | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/eac47af5-57a0-4b3f-9206-2ad1b01a823e?from=github-finance) |
 | **Zurich Canada** | Compliance, Intern | Toronto, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/1265878c-6228-4c92-bda3-aad2b950b06a?from=github-finance) |
 | **CN** | Procurement – 3rd Party Risk Management, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/4b681a5f-a6f5-4d06-b168-9ac92d2ee116?from=github-finance) |
 | **Canadian Natural Resources** | GHG & Air Regulatory, Intern | Calgary, AB | Fall 2027<br><sub>12 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/de2a6a7f-6ca3-41c4-b82a-aa6eaceb651e?from=github-finance) |
 | **EQ Bank** | Stress Testing – Risk Management, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Nov 9 | [Apply ↗](https://coawp.com/go/aff7de6d-1157-4ee7-892b-ea3c99af6a49?from=github-finance) |
-| **PCL Construction** | HSE, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/c027f6ed-745b-413b-8680-4954c47646d3?from=github-finance) |
 | **Nutrien** | Emergency Preparedness, Intern | Saskatoon, SK | 4 months | Nov 1 | [Apply ↗](https://coawp.com/go/4a6a34de-2339-4fbb-a5a6-42a18954a407?from=github-finance) |
 | **BMW Group (BMW Canada)** | Compliance, Intern | Richmond Hill, ON | 12 months | Oct 27 | [Apply ↗](https://coawp.com/go/136f0503-bf03-4b62-aa60-d2e14d15f421?from=github-finance) |
 | **Eclipse Automation** | Health, Safety and Environment (HSE), Co-op | Cambridge, ON | — | Oct 20 | [Apply ↗](https://coawp.com/go/529ab247-8390-4a6c-b96f-6ef04149921d?from=github-finance) |
