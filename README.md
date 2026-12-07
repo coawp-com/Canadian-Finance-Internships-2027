@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 1 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 10 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 66 | 8 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 66 | 9 |
 | [Corporate Finance](#corporate-finance) | 12 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 1 | 0 |
 | [Risk & Compliance](#risk--compliance) | 19 | 2 |
@@ -56,6 +56,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **PCL Construction** | Accounting, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/12d5b7b8-21d7-4fbb-b42d-10ec3c1c92a4?from=github-finance) |
 | **Moment Energy** | Accounting, Co-op | Surrey, BC | Winter 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/aa7f7f97-3ddc-41cc-a432-a60144b6ab04?from=github-finance) |
 | **Canfor** | Finance Analyst, Co-op | Vancouver, BC | — | Dec 3 | [Apply ↗](https://coawp.com/go/4c9a6639-f859-430e-8b39-edc156e9f5a0?from=github-finance) |
 | **Aecon** | Finance, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 18 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/61c58fe3-095a-4629-b386-83499c6ca18d?from=github-finance) |
@@ -90,7 +91,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Accountant – Assurance and Accounting, Co-op | Ontario | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/adb60b89-07b2-4242-8249-3857184b4763?from=github-finance) |
 | **Fleetway** | Finance, Co-op | Saint John, NB | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/a0da4f5c-a223-4822-85bf-2fd4f27dd347?from=github-finance) |
 | **J.D. Irving** | Finance, Co-op | Saint John, NB | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/d7660ecb-cc0e-4541-99f1-e1b5b5c409c3?from=github-finance) |
-| **PCL Construction** | Accounting, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/12d5b7b8-21d7-4fbb-b42d-10ec3c1c92a4?from=github-finance) |
 | **Volvo Group (Nova Bus, Prevost, Volvo Trucks Canada)** | Taxation, Intern<br><sub>Requires French</sub> | Sainte-Foy, QC | Winter 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/2df08b95-8528-4405-9351-b3c69dccf4ac?from=github-finance) |
 | **MNP** | Accountant – Assurance and Accounting, Co-op | Sarnia, ON | Winter 2028 | Nov 5 | [Apply ↗](https://coawp.com/go/37c044d8-8afd-4c10-89a2-22b02a1fa256?from=github-finance) |
 | ↳ | Accountant – Assurance and Accounting, Co-op | Strathroy, ON | Fall 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/44f02f06-153b-4c0d-91d3-02f04e70aff3?from=github-finance) |
