@@ -15,12 +15,12 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 2 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 9 | 0 |
+| [Investments & Asset Management](#investments--asset-management) | 8 | 0 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 65 | 13 |
 | [Corporate Finance](#corporate-finance) | 11 | 1 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 1 | 0 |
 | [Risk & Compliance](#risk--compliance) | 18 | 5 |
-| [Actuarial & Insurance](#actuarial--insurance) | 3 | 1 |
+| [Actuarial & Insurance](#actuarial--insurance) | 4 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -47,7 +47,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Investments & Asset Management
 
-<sub>9 open roles</sub>
+<sub>8 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -56,7 +56,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CAPREIT** | Investments, Intern | Toronto, ON | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/b888c21f-5397-4b16-a523-63461422e0b9?from=github-finance) |
 | **Dawson** | Future Student Opportunities, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Nov 12 | [Apply ↗](https://coawp.com/go/7d6f92ec-6f81-4a07-852d-1fd9c7a816f6?from=github-finance) |
 | **Fengate** | Commercial/​Residential Asset Management, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/ea6d1286-1008-467f-8e6a-b4bad09cb088?from=github-finance) |
-| **University Pension Plan** | Analyst – Portfolio Construction, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/40df1420-2687-4b55-90a4-3b09bd9b65aa?from=github-finance) |
 | **StepStone Group** | Private Equity Infrastructure & Real Assets Analyst, Co-op | Toronto, ON | Winter, Summer 2027<br><sub>6 or 8 months</sub> | Sep 30 | [Apply ↗](https://coawp.com/go/e756668c-5282-4f34-8165-91423d8b43cb?from=github-finance) |
 | **Sagard** | Portfolio & Market Intelligence Analyst, Intern | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Jul 28 | [Apply ↗](https://coawp.com/go/9e79cc77-fe75-4865-a424-3701b9d049b6?from=github-finance) |
 | ↳ | Investment – Portage, Intern | Toronto, ON | Winter 2027 | Jul 26 | [Apply ↗](https://coawp.com/go/6f886a7c-7231-45b9-8d9f-30d99b80dccc?from=github-finance) |
@@ -196,11 +195,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Actuarial & Insurance
 
-<sub>3 open roles</sub>
+<sub>4 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **WTW** | Actuarial Consulting – Retirement, Intern<br><sub>Requires French</sub> | Montréal, QC<br><sub>Hybrid</sub> | Summer, Fall 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/7b34acac-ef35-4e79-a346-620fb2d10280?from=github-finance) |
+| **WTW** | Actuarial Consulting – Retirement, Intern<br><sub>Requires French</sub> | Montréal, QC<br><sub>Hybrid</sub> | Winter, Summer, Fall 2028 | Dec 10 | [Apply ↗](https://coawp.com/go/10d4d451-5aed-438a-8151-617e49e85708?from=github-finance) |
+| ↳ | Actuarial Consulting – Retirement, Intern<br><sub>Requires French</sub> | Montréal, QC<br><sub>Hybrid</sub> | Summer, Fall 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/7b34acac-ef35-4e79-a346-620fb2d10280?from=github-finance) |
 | **University Pension Plan** | Analyst – Actuary, Intern | Toronto, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/a908e64a-486d-4c07-a93d-079aa7b54ddb?from=github-finance) |
 | **Hannover Re** | Underwriting, Intern | Hamilton, ON | 2 months | Nov 12 | [Apply ↗](https://coawp.com/go/a569c20e-50ab-4ca0-8947-3649f55c6474?from=github-finance) |
 
