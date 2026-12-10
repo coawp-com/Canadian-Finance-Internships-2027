@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**110 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**109 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Vancouver, Calgary and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 65 | 12 |
 | [Corporate Finance](#corporate-finance) | 11 | 1 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 1 | 0 |
-| [Risk & Compliance](#risk--compliance) | 19 | 5 |
+| [Risk & Compliance](#risk--compliance) | 18 | 5 |
 | [Actuarial & Insurance](#actuarial--insurance) | 2 | 0 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
@@ -169,7 +169,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Risk & Compliance
 
-<sub>19 open roles</sub>
+<sub>18 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -181,7 +181,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **BFL Canada** | Compliance, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 3 | [Apply ↗](https://coawp.com/go/a70fe29b-ce28-4466-88c8-f5dc5db10b0a?from=github-finance) |
 | **Ontario Energy Board** | Natural Gas, Co-op | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/eac47af5-57a0-4b3f-9206-2ad1b01a823e?from=github-finance) |
 | **CN** | Procurement – 3rd Party Risk Management, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/4b681a5f-a6f5-4d06-b168-9ac92d2ee116?from=github-finance) |
-| **Region of Waterloo** | Tobacco Test Shopper, Student | Kitchener, ON | — | Nov 24 | [Apply ↗](https://coawp.com/go/7db8e9cd-1c97-4bb0-9992-4bc3cc65ea4c?from=github-finance) |
 | **Canadian Natural Resources** | GHG & Air Regulatory, Intern | Calgary, AB | Fall 2027<br><sub>12 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/de2a6a7f-6ca3-41c4-b82a-aa6eaceb651e?from=github-finance) |
 | **Nutrien** | Emergency Preparedness, Intern | Saskatoon, SK | 4 months | Nov 1 | [Apply ↗](https://coawp.com/go/4a6a34de-2339-4fbb-a5a6-42a18954a407?from=github-finance) |
 | **BMW Group (BMW Canada)** | Compliance, Intern | Richmond Hill, ON | 12 months | Oct 27 | [Apply ↗](https://coawp.com/go/136f0503-bf03-4b62-aa60-d2e14d15f421?from=github-finance) |
