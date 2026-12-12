@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**107 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**106 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Vancouver, Calgary and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 3 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 2 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 8 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 60 | 12 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 59 | 11 |
 | [Corporate Finance](#corporate-finance) | 10 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 1 | 0 |
 | [Risk & Compliance](#risk--compliance) | 19 | 5 |
@@ -66,7 +66,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>60 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -76,7 +76,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Trade & Customs (Tax), Intern | Vaughan, ON | Winter 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/ffaa7720-98f7-440e-8963-0c482df69c05?from=github-finance) |
 | **Colas Canada** | Accounting, Intern | Lévis, QC | — | Dec 8 | [Apply ↗](https://coawp.com/go/3e5ed539-78c3-4a40-827c-e68d24116e89?from=github-finance) |
 | **Ontario Energy Board** | Finance, Co-op | Toronto, ON | — | Dec 8 | [Apply ↗](https://coawp.com/go/0c3074b6-9bac-42f1-b5db-9604e8e3b437?from=github-finance) |
-| **Public Health Ontario** | Finance, Intern | Canada | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/35cec6dc-4f4b-461d-a056-6a4b9077160b?from=github-finance) |
 | **Haventree Bank** | Property Tax, Intern | Toronto, ON | — | Dec 8 | [Apply ↗](https://coawp.com/go/a4ab24db-7a29-440e-b470-5f20c5ff4158?from=github-finance) |
 | **Richter** | Tax Assembler, Intern | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/675bebb7-767e-4865-8be2-710ed18af1ca?from=github-finance) |
 | **EMCO Corporation** | AP Analyst, Co-op | London, ON | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/5ef9e98a-60c3-453b-b551-51238ac8a3fc?from=github-finance) |
