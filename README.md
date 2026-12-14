@@ -13,12 +13,12 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 3 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 3 | 1 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 2 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 3 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 8 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 62 | 11 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 62 | 7 |
 | [Corporate Finance](#corporate-finance) | 11 | 0 |
-| [Risk & Compliance](#risk--compliance) | 21 | 5 |
+| [Risk & Compliance](#risk--compliance) | 21 | 3 |
 | [Actuarial & Insurance](#actuarial--insurance) | 4 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
