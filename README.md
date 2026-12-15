@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**146 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**145 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Winnipeg. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Investments & Asset Management](#investments--asset-management) | 14 | 5 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 66 | 11 |
 | [Corporate Finance](#corporate-finance) | 16 | 2 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 10 | 9 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 9 | 8 |
 | [Risk & Compliance](#risk--compliance) | 27 | 9 |
 | [Actuarial & Insurance](#actuarial--insurance) | 4 | 2 |
 
@@ -176,7 +176,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Banking & Wealth Advisory
 
-<sub>10 open roles</sub>
+<sub>9 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -186,7 +186,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | ASPIRE Commercial Banking – Real Estate Banking, Co-op | Burlington, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/da1fc64f-a19f-4f94-aaf5-93b7a00fb0c7?from=github-finance) |
 | ↳ | Commercial Banking – Roynat Capital, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/df27774e-4cca-4337-a5a8-eada358079a1?from=github-finance) |
 | **RBC** | Client Advisor – Personal Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/8733b1c8-3d11-446b-bf09-f5e8e117bbb1?from=github-finance) |
-| ↳ | Client Relationship – Commercial Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/f6b06492-5300-41a8-8db5-5d10dabef8f5?from=github-finance) |
 | **Scotiabank** | Wealth Management – Financial Planner, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/159466b6-33aa-4811-a2c9-5a77993a2f1c?from=github-finance) |
 | ↳ | Wealth Management, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/e33338ac-cdeb-4752-82f8-0caf459c23bd?from=github-finance) |
 | ↳ | Wealth Management, Co-op | Victoria, BC | Summer 2027<br><sub>4 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/fa913e9c-d3ce-46e2-9207-d1943001cd5c?from=github-finance) |
