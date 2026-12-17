@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**182 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**185 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 9 | 5 |
 | [Investments & Asset Management](#investments--asset-management) | 16 | 7 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 72 | 11 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 75 | 14 |
 | [Corporate Finance](#corporate-finance) | 19 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 24 |
 | [Risk & Compliance](#risk--compliance) | 28 | 10 |
@@ -81,11 +81,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>72 open roles</sub>
+<sub>75 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **CN** | Receivables Management, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/64e1c79a-f3db-4bac-8e1b-8e08cfdef9b8?from=github-finance) |
+| **KPMG** | Opportunities in Audit, Intern | Sault Ste. Marie, ON | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/53bcd582-a165-427f-a47a-7e42b2600cc2?from=github-finance) |
+| **CN** | Canadian Property Tax – Indigenous, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/0dc22473-f1b0-4013-ae7f-4f381939cb0b?from=github-finance) |
+| ↳ | Receivables Management, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/64e1c79a-f3db-4bac-8e1b-8e08cfdef9b8?from=github-finance) |
+| **Inter Pipeline** | Accounts Payable, Intern | Calgary, AB | 6 months | Dec 15 | [Apply ↗](https://coawp.com/go/cb2490b6-d00e-4983-87ad-4b78b2ee4d49?from=github-finance) |
 | **Mackenzie Investments** | Tax & Estate Planning, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/1259d359-66bc-4388-b9b2-1d84a16bb493?from=github-finance) |
 | **RBC** | Financial Analyst – Insurance, Intern | Mississauga, ON | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/209456d5-819a-4095-bd47-0c58cb3fd0ed?from=github-finance) |
 | **KPMG** | Private Enterprise Audit Mentorship Program, Intern | Langley, BC<br>Abbotsford, BC<br><sub>+1 more</sub> | Winter 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/db026cf7-4215-4be5-a597-d81541485991?from=github-finance) |
