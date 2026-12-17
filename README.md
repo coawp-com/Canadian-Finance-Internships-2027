@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**185 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**186 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 2 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 9 | 5 |
-| [Investments & Asset Management](#investments--asset-management) | 16 | 7 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 75 | 14 |
-| [Corporate Finance](#corporate-finance) | 19 | 3 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 24 |
-| [Risk & Compliance](#risk--compliance) | 28 | 10 |
-| [Actuarial & Insurance](#actuarial--insurance) | 8 | 4 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 9 | 3 |
+| [Investments & Asset Management](#investments--asset-management) | 16 | 4 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 76 | 8 |
+| [Corporate Finance](#corporate-finance) | 19 | 2 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 23 |
+| [Risk & Compliance](#risk--compliance) | 28 | 6 |
+| [Actuarial & Insurance](#actuarial--insurance) | 8 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -81,10 +81,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>75 open roles</sub>
+<sub>76 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BGIS** | Finance, Intern | Markham, ON<br>Ottawa, ON | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/2f6f8600-5a84-4ea1-8e57-ab30555986f8?from=github-finance) |
 | **KPMG** | Opportunities in Audit, Intern | Sault Ste. Marie, ON | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/53bcd582-a165-427f-a47a-7e42b2600cc2?from=github-finance) |
 | **CN** | Canadian Property Tax – Indigenous, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/0dc22473-f1b0-4013-ae7f-4f381939cb0b?from=github-finance) |
 | ↳ | Receivables Management, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/64e1c79a-f3db-4bac-8e1b-8e08cfdef9b8?from=github-finance) |
