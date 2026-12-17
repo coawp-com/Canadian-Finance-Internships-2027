@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**190 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**191 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 77 | 9 |
 | [Corporate Finance](#corporate-finance) | 19 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 23 |
-| [Risk & Compliance](#risk--compliance) | 30 | 8 |
+| [Risk & Compliance](#risk--compliance) | 31 | 8 |
 | [Actuarial & Insurance](#actuarial--insurance) | 8 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
@@ -232,7 +232,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Risk & Compliance
 
-<sub>30 open roles</sub>
+<sub>31 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -247,6 +247,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **PwC** | Risk Services, Co-op | Canada | Winter 2028 | Dec 10 | [Apply ↗](https://coawp.com/go/18779c63-d123-4d86-8dee-75efcca553e5?from=github-finance) |
 | ↳ | Risk Services, Co-op | Canada | Fall 2028 | Dec 10 | [Apply ↗](https://coawp.com/go/dadaa9bf-e654-45b9-8bd3-2355615590f5?from=github-finance) |
 | **RBC** | Financial Analyst – Commercial Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/336acf55-a4d0-4a6d-8827-e9a6a5790f52?from=github-finance) |
+| **Trans Mountain** | Regulatory Summer Student | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/cd31533c-69df-4b25-a7a2-15c77b025114?from=github-finance) |
 | **Mackenzie Investments** | Risk Department, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/0a9b4929-f26d-4af0-8946-f26143392dac?from=github-finance) |
 | **Scotiabank** | Wealth Management – National Supervision, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/fb9e0b57-75f5-45a9-b36f-ec058ab4270a?from=github-finance) |
 | **Ontario Energy Board** | Inspection & Enforcement, Co-op | Toronto, ON | 8 months | Dec 8 | [Apply ↗](https://coawp.com/go/29224e7e-36b0-4589-b938-6a5491ca0b49?from=github-finance) |
