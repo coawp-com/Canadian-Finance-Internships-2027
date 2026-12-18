@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**194 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**195 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 80 | 12 |
 | [Corporate Finance](#corporate-finance) | 19 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 23 |
-| [Risk & Compliance](#risk--compliance) | 30 | 8 |
+| [Risk & Compliance](#risk--compliance) | 31 | 9 |
 | [Actuarial & Insurance](#actuarial--insurance) | 8 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
@@ -236,10 +236,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Risk & Compliance
 
-<sub>30 open roles</sub>
+<sub>31 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Trans Mountain** | Security, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/d5aba191-4805-428e-b6e5-765d3b85c5de?from=github-finance) |
 | **BGIS** | Health Safety and Environment, Intern | Markham, ON<br>Toronto, ON | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/764a4f63-a081-4773-9226-a19413624a37?from=github-finance) |
 | **CDPQ** | Geopolitical Risk and Cross-Sector Analysis, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/51a768a0-dd04-46d2-a6f7-663f598655f6?from=github-finance) |
 | **RBC** | Risk Governance – Personal Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/551203b4-0b69-4298-a052-169306059b32?from=github-finance) |
