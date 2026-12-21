@@ -15,12 +15,12 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 10 | 0 |
-| [Investments & Asset Management](#investments--asset-management) | 17 | 4 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 78 | 12 |
+| [Investments & Asset Management](#investments--asset-management) | 17 | 1 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 78 | 10 |
 | [Corporate Finance](#corporate-finance) | 19 | 1 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 3 |
-| [Risk & Compliance](#risk--compliance) | 33 | 7 |
-| [Actuarial & Insurance](#actuarial--insurance) | 8 | 2 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 2 |
+| [Risk & Compliance](#risk--compliance) | 33 | 5 |
+| [Actuarial & Insurance](#actuarial--insurance) | 8 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
