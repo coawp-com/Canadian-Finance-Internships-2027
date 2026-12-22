@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-**199 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**201 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Winnipeg. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 9 | 0 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 10 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 18 | 3 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 84 | 9 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 85 | 10 |
 | [Corporate Finance](#corporate-finance) | 19 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 0 |
 | [Risk & Compliance](#risk--compliance) | 32 | 4 |
@@ -38,10 +38,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Investment Banking & Capital Markets
 
-<sub>9 open roles</sub>
+<sub>10 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Investment Banking Analyst, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2028<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/26fea6f3-7f86-4f98-b7e9-9a46bf561829?from=github-finance) |
 | **RBC** | Global Investment Banking Summer Analyst – Real Estate | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/1a4d9728-0c9a-4c60-890d-3bffab634821?from=github-finance) |
 | ↳ | Mid-Market M&A – Commercial Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/94c7ce0c-2e8b-45cf-9e79-0f47ead0b07a?from=github-finance) |
 | **Scotiabank** | Debt Capital Markets, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/4969fd7d-09a0-48ae-86f6-5151dff68661?from=github-finance) |
@@ -83,10 +84,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>84 open roles</sub>
+<sub>85 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BDO Canada** | Assurance, Co-op | Kitchener, ON<br>Windsor, ON<br><sub>+7 more</sub> | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/ef39f511-7669-432a-8b32-211e4f6bbfdc?from=github-finance) |
 | **Colas Canada** | Accounting Clerk, Intern | Markham, ON | 4 months | Dec 20 | [Apply ↗](https://coawp.com/go/314de7a0-b444-4d2f-b849-8ebca4360775?from=github-finance) |
 | **OPG** | Accounting & Finance, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/17cdeb3d-2f6b-4c9e-89fa-3ac863d995f1?from=github-finance) |
 | **PCL Construction** | Accounting, Intern | Winnipeg, MB | Summer 2027<br><sub>4 or 8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/379392c3-9567-423c-9dcd-461a1c3c929f?from=github-finance) |
