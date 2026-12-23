@@ -2,13 +2,13 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **250 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 22, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **250 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 43 added in the past 7 days</sub>
+<sub>The newest 5 of 32 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,11 +27,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 14 | 2 |
-| [Investments & Asset Management](#investments--asset-management) | 24 | 8 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 99 | 14 |
+| [Investments & Asset Management](#investments--asset-management) | 24 | 7 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 99 | 8 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 36 | 1 |
-| [Risk & Compliance](#risk--compliance) | 42 | 13 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 36 | 0 |
+| [Risk & Compliance](#risk--compliance) | 42 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 14 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
