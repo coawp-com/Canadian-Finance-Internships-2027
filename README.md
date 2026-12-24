@@ -2,7 +2,7 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **250 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **249 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 14 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 24 | 7 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 99 | 8 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 98 | 8 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 36 | 0 |
 | [Risk & Compliance](#risk--compliance) | 42 | 10 |
@@ -106,7 +106,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>99 open roles</sub>
+<sub>98 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -196,8 +196,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **MNP** | Accountant, Co-op | Port Hope, ON | Winter 2027<br><sub>4 months</sub> | Sep 15 | [Apply ↗](https://coawp.com/go/be2689e3-2e0f-462f-8535-d48c15a1af8c?from=github-finance) |
 | ↳ | Accountant – Tax, Co-op | Waterloo, ON | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/75fb732e-628b-40ca-b24e-ec5119d01350?from=github-finance) |
 | **GoMaterials** | Finance and Accounting, Intern | Montréal, QC<br>Canada<br><sub>Hybrid</sub> | Winter 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/295e547d-64cc-40d8-a326-46fb6aba39b2?from=github-finance) |
-| **MNP** | Assurance Services, Intern | Winnipeg, MB | — | Aug 25 | [Apply ↗](https://coawp.com/go/a9ea4bcb-dcb3-4646-b544-2e8c9af4857a?from=github-finance) |
-| ↳ | Assurance and Accounting, Co-op | [Kamloops, BC](https://coawp.com/go/e09915bd-88ef-4169-9ee4-15b9224a892e?from=github-finance)<br>[Kelowna, BC](https://coawp.com/go/0f829b27-35d3-4144-82c8-9aa000d42e2c?from=github-finance)<br>[Terrace, BC](https://coawp.com/go/a65e3679-c797-496d-8d9a-4ca5937c55fa?from=github-finance) | Winter 2028<br><sub>8 months</sub> | Aug 5 | [Apply ↗](https://coawp.com/go/e09915bd-88ef-4169-9ee4-15b9224a892e?from=github-finance) |
+| **MNP** | Assurance and Accounting, Co-op | [Kamloops, BC](https://coawp.com/go/e09915bd-88ef-4169-9ee4-15b9224a892e?from=github-finance)<br>[Kelowna, BC](https://coawp.com/go/0f829b27-35d3-4144-82c8-9aa000d42e2c?from=github-finance)<br>[Terrace, BC](https://coawp.com/go/a65e3679-c797-496d-8d9a-4ca5937c55fa?from=github-finance) | Winter 2028<br><sub>8 months</sub> | Aug 5 | [Apply ↗](https://coawp.com/go/e09915bd-88ef-4169-9ee4-15b9224a892e?from=github-finance) |
 | ↳ | Accountant, Assurance and Accounting – Audit, Co-op | London, ON | Fall 2027 | Jun 18 | [Apply ↗](https://coawp.com/go/b1ec5dbc-9e6f-4c79-866a-092e03bec2a8?from=github-finance) |
 | **Baker Tilly SNT** | Term, Co-op | Greater Sudbury, ON | Winter 2027<br><sub>4 months</sub> | May 12 | [Apply ↗](https://coawp.com/go/be398734-8c9a-4c96-bd91-6b2579ade3c5?from=github-finance) |
 
