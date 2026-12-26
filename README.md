@@ -2,13 +2,13 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **276 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **279 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 47 added in the past 7 days</sub>
+<sub>The newest 5 of 50 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -28,11 +28,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 3 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 14 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 26 | 8 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 106 | 13 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 107 | 14 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 11 |
 | [Risk & Compliance](#risk--compliance) | 47 | 12 |
-| [Actuarial & Insurance](#actuarial--insurance) | 15 | 3 |
+| [Actuarial & Insurance](#actuarial--insurance) | 17 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -108,7 +108,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>106 open roles</sub>
+<sub>107 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -119,6 +119,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Town of Lakeshore** | Accounting, Co-op | Belle River, ON | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/f9685185-73e5-4cbb-9897-fb2d056107d0?from=github-finance) |
 | **BDO Canada** | Financial Reporting & Insights, Co-op | Ottawa, ON | Summer, Fall 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/c739338a-ded2-4b77-acba-2d261b2ff428?from=github-finance) |
 | ↳ | FR&I, Co-op | [Ottawa, ON](https://coawp.com/go/9de21e47-9f8d-4d53-8272-594b32665b9f?from=github-finance)<br>[Cornwall, ON](https://coawp.com/go/3c1eee0b-4074-4244-a286-776409528c56?from=github-finance) | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/9de21e47-9f8d-4d53-8272-594b32665b9f?from=github-finance) |
+| **Sun Life** | Financial Control Specialist, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/5566a18e-5983-41a8-ba78-65fd242d6cd7?from=github-finance) |
 | **OPG** | Accounting & Finance, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/cf6d261f-de23-4c78-a084-2c1caedb5861?from=github-finance) |
 | **RBC** | Finance Internal Audit, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/541ab11c-3989-4ec2-94e8-b6849cc2612d?from=github-finance) |
 | **BDO Canada** | Assurance, Co-op | Kitchener, ON<br>Windsor, ON<br><sub>+7 more</sub> | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/ef39f511-7669-432a-8b32-211e4f6bbfdc?from=github-finance) |
@@ -335,10 +336,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Actuarial & Insurance
 
-<sub>15 open roles</sub>
+<sub>17 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Sun Life** | Disability Case Associate, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/02c2fb14-802f-41e4-af67-8363da9b2e1e?from=github-finance) |
+| ↳ | Underwriting Risk Management Associate, Intern | Waterloo, ON<br>Toronto, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bfd19b48-59ac-440a-a194-1a54ae2bc120?from=github-finance) |
 | **Chubb** | Claims, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/85bdfa3e-e772-4fa0-88c2-7937b31c122a?from=github-finance) |
 | ↳ | Actuary, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/81ba2c50-140a-4268-a0e9-de1606e81271?from=github-finance) |
 | ↳ | Underwriting, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/7aa47db9-1525-4bb9-9cf3-b38ba239226e?from=github-finance) |
