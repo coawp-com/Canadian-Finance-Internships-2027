@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **261 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **262 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 40 added in the past 7 days</sub>
+<sub>The newest 5 of 41 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
 | **PCL Construction** | Accounting, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/12e49e8c-ac7e-44da-8546-ab1793d5bdf2?from=github-finance) |
+| **RBC** | Client Advisor – Personal Banking, Intern | Toronto, ON<br>Richmond Hill, ON<br><sub>+6 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/84c5ad08-6c60-431d-90ec-018e7fca13cd?from=github-finance) |
 | **Pharmascience** | Health and Safety, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/09c99f5d-5190-484e-b8f2-e0f08274be03?from=github-finance) |
 | **Techo-Bloc** | Finance – Credit and Collections, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | — | Dec 23 | [Apply ↗](https://coawp.com/go/5a5fb521-c76b-403c-993a-3e65c9d75386?from=github-finance) |
-| ↳ | Finance – Credit & Collections, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | — | Dec 23 | [Apply ↗](https://coawp.com/go/02109671-ce42-4112-965d-4cbe556e12c4?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investments & Asset Management](#investments--asset-management) | 24 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 97 | 10 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 49 | 11 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 12 |
 | [Risk & Compliance](#risk--compliance) | 42 | 12 |
 | [Actuarial & Insurance](#actuarial--insurance) | 17 | 5 |
 
@@ -226,11 +226,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Banking & Wealth Advisory
 
-<sub>49 open roles</sub>
+<sub>50 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **RBC** | Client Advisor – Personal Banking, Intern | [Prince George, BC](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance)<br>[Kamloops, BC](https://coawp.com/go/7b1db083-761b-476c-90e3-fca8b7b7918c?from=github-finance)<br>[Terrace, BC](https://coawp.com/go/8988299d-3f1b-45cc-825b-a5e21c79fc02?from=github-finance)<br>[Quesnel, BC](https://coawp.com/go/b838e88a-eb5e-4772-9e94-a2c331f015c6?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance) |
+| **RBC** | Client Advisor – Personal Banking, Intern | Toronto, ON<br>Richmond Hill, ON<br><sub>+6 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/84c5ad08-6c60-431d-90ec-018e7fca13cd?from=github-finance) |
+| ↳ | Client Advisor – Personal Banking, Intern | [Prince George, BC](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance)<br>[Kamloops, BC](https://coawp.com/go/7b1db083-761b-476c-90e3-fca8b7b7918c?from=github-finance)<br>[Terrace, BC](https://coawp.com/go/8988299d-3f1b-45cc-825b-a5e21c79fc02?from=github-finance)<br>[Quesnel, BC](https://coawp.com/go/b838e88a-eb5e-4772-9e94-a2c331f015c6?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance) |
 | ↳ | Client Advisor – Personal Banking, Intern | Vancouver, BC<br>White Rock, BC<br><sub>+7 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/7c536333-4a37-4d05-b9f5-062b6f755a39?from=github-finance) |
 | ↳ | Personal Banking – Client Advisor, Intern | [Alberta](https://coawp.com/go/bfb90c9b-a464-444c-9ea2-5a72f77a612f?from=github-finance)<br>[Red Deer, AB](https://coawp.com/go/d0f245eb-3e34-4847-a6c4-b3349ec29a91?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/bfb90c9b-a464-444c-9ea2-5a72f77a612f?from=github-finance) |
 | ↳ | Personal Banking Client Advisor, Intern | [Edmonton, AB](https://coawp.com/go/0883d2e1-8e49-4c60-918c-f5dfb7051597?from=github-finance)<br>[Grande Prairie, AB](https://coawp.com/go/7ed2b6f4-76dc-4c78-90a7-8b70399ddd5d?from=github-finance)<br>[Medicine Hat, AB](https://coawp.com/go/da6f354a-1d9d-4957-91cd-5b731f296c05?from=github-finance)<br>[Toronto, ON](https://coawp.com/go/1e1b6e01-cdd6-4660-82ae-e526c90e7c1d?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/0883d2e1-8e49-4c60-918c-f5dfb7051597?from=github-finance) |
