@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **273 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **274 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 23 added in the past 7 days</sub>
+<sub>The newest 5 of 24 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-finance) |
 | **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
 | **Gerdau** | Accounting, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/90f0cd6c-cbe0-4b04-91bf-918e47c3dbc1?from=github-finance) |
 | **PCL Construction** | Accounting, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/12e49e8c-ac7e-44da-8546-ab1793d5bdf2?from=github-finance) |
-| **RBC** | Client Advisor – Personal Banking, Intern | Toronto, ON<br>Richmond Hill, ON<br><sub>+6 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/84c5ad08-6c60-431d-90ec-018e7fca13cd?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -32,7 +32,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 1 |
 | [Risk & Compliance](#risk--compliance) | 49 | 6 |
-| [Actuarial & Insurance](#actuarial--insurance) | 17 | 5 |
+| [Actuarial & Insurance](#actuarial--insurance) | 18 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -331,10 +331,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Actuarial & Insurance
 
-<sub>17 open roles</sub>
+<sub>18 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
 | **Sun Life** | Disability Case Associate, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/02c2fb14-802f-41e4-af67-8363da9b2e1e?from=github-finance) |
 | ↳ | Underwriting Risk Management Associate, Intern | Waterloo, ON<br>Toronto, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bfd19b48-59ac-440a-a194-1a54ae2bc120?from=github-finance) |
 | **Chubb** | Claims, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/85bdfa3e-e772-4fa0-88c2-7937b31c122a?from=github-finance) |
