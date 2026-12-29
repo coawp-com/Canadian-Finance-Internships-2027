@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **276 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **279 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 13 added in the past 7 days</sub>
+<sub>The newest 5 of 15 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **CN** | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| **CN** | Financial Reporting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/48893695-9b9d-4b25-85ee-2f5016f49728?from=github-finance) |
+| ↳ | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| ↳ | Internal Audit, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/d3475cff-fc81-4df5-9048-c4f6681c88b7?from=github-finance) |
 | **PCL Construction** | Corporate Accounting, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3a0c2e45-3f3e-4a44-90e2-5a58eeeb9a21?from=github-finance) |
 | **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
-| **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-finance) |
-| **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -28,11 +28,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 15 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 24 | 0 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 101 | 8 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 103 | 10 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 1 |
 | [Risk & Compliance](#risk--compliance) | 49 | 2 |
-| [Actuarial & Insurance](#actuarial--insurance) | 18 | 1 |
+| [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -105,11 +105,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>101 open roles</sub>
+<sub>103 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **CN** | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| **CN** | Financial Reporting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/48893695-9b9d-4b25-85ee-2f5016f49728?from=github-finance) |
+| ↳ | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| ↳ | Internal Audit, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/d3475cff-fc81-4df5-9048-c4f6681c88b7?from=github-finance) |
 | **PCL Construction** | Corporate Accounting, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3a0c2e45-3f3e-4a44-90e2-5a58eeeb9a21?from=github-finance) |
 | **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
 | **Gerdau** | Accounting, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/90f0cd6c-cbe0-4b04-91bf-918e47c3dbc1?from=github-finance) |
@@ -333,7 +335,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Actuarial & Insurance
 
-<sub>18 open roles</sub>
+<sub>19 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -347,6 +349,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **RGA** | Actuarial – EMEA Inforce Management, Intern | Toronto, ON<br><sub>Hybrid</sub> | Fall 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/8a909c4f-2b91-49b8-bf67-1ec55be45824?from=github-finance) |
 | **Sompo International Holdings** | Commercial Property Underwriting, Intern | Toronto, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/f8d73edd-d963-4f41-bcbd-5f5425826297?from=github-finance) |
 | **Beneva** | Actuarial – Property & Casualty Insurance, Intern | Québec, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/7ea7817a-c08e-42b4-92af-1b8376ccd40a?from=github-finance) |
+| **iA Financial Group** | Actuarial, Intern<br><sub>Requires French</sub> | Québec, QC<br>Montréal, QC | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b80445cc-f2b1-4685-b2cc-724ec46ec920?from=github-finance) |
 | **RBC** | Claims Initiatives Specialist – Insurance, Intern | Mississauga, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/be3715dd-2dca-4227-9ea6-a15dfe0d642d?from=github-finance) |
 | ↳ | Actuarial Analyst, Intern | Mississauga, ON | Summer 2027<br><sub>4, 8, 12 or 16 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/b5a7217b-7667-4fa7-9045-bba9e73733d2?from=github-finance) |
 | **WTW** | Actuarial Consulting – Retirement, Intern<br><sub>Requires French</sub> | Montréal, QC<br><sub>Hybrid</sub> | Winter, Summer, Fall 2028 | Dec 10 | [Apply ↗](https://coawp.com/go/10d4d451-5aed-438a-8151-617e49e85708?from=github-finance) |
