@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **274 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **276 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 11 added in the past 7 days</sub>
+<sub>The newest 5 of 13 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CN** | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| **PCL Construction** | Corporate Accounting, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3a0c2e45-3f3e-4a44-90e2-5a58eeeb9a21?from=github-finance) |
 | **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-finance) |
 | **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
-| **Gerdau** | Accounting, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/90f0cd6c-cbe0-4b04-91bf-918e47c3dbc1?from=github-finance) |
-| **PCL Construction** | Accounting, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/12e49e8c-ac7e-44da-8546-ab1793d5bdf2?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 15 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 24 | 0 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 99 | 6 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 101 | 8 |
 | [Corporate Finance](#corporate-finance) | 18 | 0 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 1 |
 | [Risk & Compliance](#risk--compliance) | 49 | 2 |
@@ -105,10 +105,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>99 open roles</sub>
+<sub>101 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CN** | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
+| **PCL Construction** | Corporate Accounting, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3a0c2e45-3f3e-4a44-90e2-5a58eeeb9a21?from=github-finance) |
 | **Wolf Midstream** | Finance and Accounting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/a50ecc9f-aa34-4706-95c7-eec96ff933a3?from=github-finance) |
 | **Gerdau** | Accounting, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/90f0cd6c-cbe0-4b04-91bf-918e47c3dbc1?from=github-finance) |
 | **PCL Construction** | Accounting, Intern | [Richmond, BC](https://coawp.com/go/12e49e8c-ac7e-44da-8546-ab1793d5bdf2?from=github-finance)<br>[Ottawa, ON](https://coawp.com/go/0ffff56d-38d9-4a08-976d-9c34b7158a58?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/12e49e8c-ac7e-44da-8546-ab1793d5bdf2?from=github-finance) |
