@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **286 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **302 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
-Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
+Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 22 added in the past 7 days</sub>
+<sub>The newest 7 of 38 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **CN** | Financial Reporting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/48893695-9b9d-4b25-85ee-2f5016f49728?from=github-finance) |
-| ↳ | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
-| ↳ | Internal Audit, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/d3475cff-fc81-4df5-9048-c4f6681c88b7?from=github-finance) |
-| **PCL Construction** | Corporate Accounting, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3a0c2e45-3f3e-4a44-90e2-5a58eeeb9a21?from=github-finance) |
-| **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
+| **BMO** | Analyst – Capital Markets Treasury, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7c781170-c8a6-488c-89de-66d5b7c0868f?from=github-finance) |
+| ↳ | Audit Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/29181ecc-ca38-4b80-8135-335ba3ad27f8?from=github-finance) |
+| ↳ | Credit Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/d36371ba-fa1f-4100-93b8-05ab960b59de?from=github-finance) |
+| ↳ | Customer Service Representative, Co-op | [Repentigny, QC](https://coawp.com/go/0d6b3f9b-3ea2-4fa2-9059-8c601b73cc78?from=github-finance)<br>[Laval, QC](https://coawp.com/go/5cb3f50e-00fb-423d-acee-fbfb19c19ac6?from=github-finance)<br>[Montréal, QC](https://coawp.com/go/be9f7482-df5a-4bd1-80be-bf53efd581a8?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/0d6b3f9b-3ea2-4fa2-9059-8c601b73cc78?from=github-finance) |
+| ↳ | Customer Service Representative, Co-op | Dollard-Des Ormeaux, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/9f7ef62f-2607-4393-a999-a77a3dbad5bf?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -28,11 +28,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 15 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 24 | 0 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 104 | 11 |
-| [Corporate Finance](#corporate-finance) | 18 | 0 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 56 | 7 |
-| [Risk & Compliance](#risk--compliance) | 49 | 2 |
-| [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 107 | 14 |
+| [Corporate Finance](#corporate-finance) | 19 | 1 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 63 | 14 |
+| [Risk & Compliance](#risk--compliance) | 53 | 6 |
+| [Actuarial & Insurance](#actuarial--insurance) | 20 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
 
@@ -105,10 +105,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>104 open roles</sub>
+<sub>107 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Audit Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/29181ecc-ca38-4b80-8135-335ba3ad27f8?from=github-finance) |
+| ↳ | Finance Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/cd4ba441-a410-4ded-a562-5e203965eb20?from=github-finance) |
+| ↳ | Valuation Product Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/d2cecce9-de68-4101-ab3f-921d4509bc50?from=github-finance) |
 | **CN** | Financial Reporting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/48893695-9b9d-4b25-85ee-2f5016f49728?from=github-finance) |
 | ↳ | Forensic Accounting, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/81bfe65d-17a2-4f5d-9b1b-b83834b75668?from=github-finance) |
 | ↳ | Internal Audit, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/d3475cff-fc81-4df5-9048-c4f6681c88b7?from=github-finance) |
@@ -208,10 +211,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Corporate Finance
 
-<sub>18 open roles</sub>
+<sub>19 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Analyst – Capital Markets Treasury, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7c781170-c8a6-488c-89de-66d5b7c0868f?from=github-finance) |
 | **ArcelorMittal Tailored Blanks** | Finance, Intern | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/be2308d7-5154-4bce-9340-a8e72cc7e520?from=github-finance) |
 | **Hydro Ottawa** | Summer Student – Finance Division | Ottawa, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/9439c691-b420-495e-bfb6-5cb52918a632?from=github-finance) |
 | **Scotiabank** | Canadian Banking – Finance, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/5494c114-cdb5-46ed-98b8-942948bba40d?from=github-finance) |
@@ -235,11 +239,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Banking & Wealth Advisory
 
-<sub>56 open roles</sub>
+<sub>63 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **BMO** | Personal Banking Associate, Co-op | [Toronto, ON](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-finance)<br>[Edmonton, AB](https://coawp.com/go/2cb33e5e-7889-4c64-bf30-95cfe23fe724?from=github-finance)<br>[Victoria, BC](https://coawp.com/go/ae15ec49-52ac-4201-8716-8565691947e4?from=github-finance)<br>[Calgary, AB](https://coawp.com/go/b8f989d8-3cac-4125-8b05-c59d50b793ea?from=github-finance)<br><sub>[+2 more postings](https://coawp.com/?near=6167865&radius=country&field=finance,insurance&company=bmo&q=%22Personal%20Banking%20Associate%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=finance)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-finance) |
+| **BMO** | Customer Service Representative, Co-op | [Repentigny, QC](https://coawp.com/go/0d6b3f9b-3ea2-4fa2-9059-8c601b73cc78?from=github-finance)<br>[Laval, QC](https://coawp.com/go/5cb3f50e-00fb-423d-acee-fbfb19c19ac6?from=github-finance)<br>[Montréal, QC](https://coawp.com/go/be9f7482-df5a-4bd1-80be-bf53efd581a8?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/0d6b3f9b-3ea2-4fa2-9059-8c601b73cc78?from=github-finance) |
+| ↳ | Customer Service Representative, Co-op | Dollard-Des Ormeaux, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/9f7ef62f-2607-4393-a999-a77a3dbad5bf?from=github-finance) |
+| ↳ | Portfolio Management Agent, Co-op | Brossard, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/30525757-d477-4023-83e9-65d73ad5a8ca?from=github-finance) |
+| ↳ | Personal Banking Associate, Co-op | [Toronto, ON](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-finance)<br>[Edmonton, AB](https://coawp.com/go/2cb33e5e-7889-4c64-bf30-95cfe23fe724?from=github-finance)<br>[Halifax, NS](https://coawp.com/go/7beab138-8c0d-4ce3-afa6-dfae8aacb80d?from=github-finance)<br>[Vancouver, BC](https://coawp.com/go/a14df0a9-e87c-4f8c-86fe-bf30a0c9e415?from=github-finance)<br><sub>[+4 more postings](https://coawp.com/?near=6167865&radius=country&field=finance,insurance&company=bmo&q=%22Personal%20Banking%20Associate%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=finance)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-finance) |
 | **RBC** | Client Advisor – Personal Banking, Intern | Toronto, ON<br>Richmond Hill, ON<br><sub>+6 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/84c5ad08-6c60-431d-90ec-018e7fca13cd?from=github-finance) |
 | ↳ | Client Advisor – Personal Banking, Intern | [Prince George, BC](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance)<br>[Kamloops, BC](https://coawp.com/go/7b1db083-761b-476c-90e3-fca8b7b7918c?from=github-finance)<br>[Terrace, BC](https://coawp.com/go/8988299d-3f1b-45cc-825b-a5e21c79fc02?from=github-finance)<br>[Quesnel, BC](https://coawp.com/go/b838e88a-eb5e-4772-9e94-a2c331f015c6?from=github-finance) | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1cffd3f7-ea8d-465e-945b-4a029582c744?from=github-finance) |
 | ↳ | Client Advisor – Personal Banking, Intern | Vancouver, BC<br>White Rock, BC<br><sub>+7 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/7c536333-4a37-4d05-b9f5-062b6f755a39?from=github-finance) |
@@ -279,10 +286,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Risk & Compliance
 
-<sub>49 open roles</sub>
+<sub>53 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BMO** | Credit Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/d36371ba-fa1f-4100-93b8-05ab960b59de?from=github-finance) |
+| ↳ | Financial Governance and Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/297f0db1-b25e-4e15-ba6b-a717f64e5258?from=github-finance) |
+| ↳ | Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c512ad37-f0c8-4f47-b6c2-fe2bffecbc69?from=github-finance) |
+| ↳ | Risk Governance and Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6454759c-a6d6-4193-a4e0-ada417750946?from=github-finance) |
 | **RBC** | Global Credit, Intern | Toronto, ON | 4 months | Dec 23 | [Apply ↗](https://coawp.com/go/56fc5da9-c585-4ee9-a025-877569ddc8d1?from=github-finance) |
 | **Pharmascience** | Health and Safety, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/09c99f5d-5190-484e-b8f2-e0f08274be03?from=github-finance) |
 | **Aecon** | Assistant Coordinator – EHS, Co-op | Toronto, ON | Summer 2027<br><sub>8 or 12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/b0459bb1-6dde-43ab-85b6-971ed5378ad2?from=github-finance) |
@@ -337,11 +348,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Actuarial & Insurance
 
-<sub>19 open roles</sub>
+<sub>20 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-finance) |
+| **BMO** | Actuarial Analyst – Pricing, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/bc5c1e35-d08b-422d-b5f1-75618af7ea31?from=github-finance) |
 | **Sun Life** | Disability Case Associate, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/02c2fb14-802f-41e4-af67-8363da9b2e1e?from=github-finance) |
 | ↳ | Underwriting Risk Management Associate, Intern | Waterloo, ON<br>Toronto, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bfd19b48-59ac-440a-a194-1a54ae2bc120?from=github-finance) |
 | **Chubb** | Claims, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/85bdfa3e-e772-4fa0-88c2-7937b31c122a?from=github-finance) |
