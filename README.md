@@ -2,13 +2,13 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **304 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **305 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 7 of 40 added in the past 7 days</sub>
+<sub>The newest 7 of 41 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 15 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 24 | 0 |
+| [Investments & Asset Management](#investments--asset-management) | 25 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 107 | 14 |
 | [Corporate Finance](#corporate-finance) | 20 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 64 | 15 |
@@ -72,10 +72,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Investments & Asset Management
 
-<sub>24 open roles</sub>
+<sub>25 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Investissement Québec** | Investment Funds, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6ae25242-dbc5-4b58-bce8-9b78a0233f88?from=github-finance) |
 | **MaRS Discovery District** | Finance & Operations, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>6 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/46ebd62a-1813-4917-9529-f490ba7b41ef?from=github-finance) |
 | **CDPQ** | Private Investment Valuation Optimization, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 or 8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/fa278fcd-848a-4965-8939-a4bb8b1f47cd?from=github-finance) |
 | **Ardian** | Secondaries & Primaries, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/6eab7819-4301-4f14-84c4-050373bfec86?from=github-finance) |
