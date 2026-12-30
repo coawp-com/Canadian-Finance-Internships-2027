@@ -2,13 +2,13 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **320 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **321 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 7 of 35 added in the past 7 days</sub>
+<sub>The newest 7 of 36 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 107 | 9 |
 | [Corporate Finance](#corporate-finance) | 20 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 76 | 15 |
-| [Risk & Compliance](#risk--compliance) | 53 | 4 |
+| [Risk & Compliance](#risk--compliance) | 54 | 5 |
 | [Actuarial & Insurance](#actuarial--insurance) | 21 | 3 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [finance in the US](https://github.com/coawp-com/US-Finance-Internships-2027).
@@ -302,7 +302,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Risk & Compliance
 
-<sub>53 open roles</sub>
+<sub>54 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -310,6 +310,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Financial Governance and Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/297f0db1-b25e-4e15-ba6b-a717f64e5258?from=github-finance) |
 | ↳ | Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c512ad37-f0c8-4f47-b6c2-fe2bffecbc69?from=github-finance) |
 | ↳ | Risk Governance and Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6454759c-a6d6-4193-a4e0-ada417750946?from=github-finance) |
+| **OMERS** | AI Governance, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/fb107279-516c-4a5a-9543-0350cd4241d6?from=github-finance) |
 | **RBC** | Global Credit, Intern | Toronto, ON | 4 months | Dec 23 | [Apply ↗](https://coawp.com/go/56fc5da9-c585-4ee9-a025-877569ddc8d1?from=github-finance) |
 | **Pharmascience** | Health and Safety, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/09c99f5d-5190-484e-b8f2-e0f08274be03?from=github-finance) |
 | **Aecon** | Assistant Coordinator – EHS, Co-op | Toronto, ON | Summer 2027<br><sub>8 or 12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/b0459bb1-6dde-43ab-85b6-971ed5378ad2?from=github-finance) |
