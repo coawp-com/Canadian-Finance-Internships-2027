@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **315 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **317 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 36 added in the past 7 days</sub>
+<sub>The newest 5 of 38 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Investment Banking Summer Analyst | Toronto, ON | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/287706b4-7bf4-4202-ac8c-e77022e4875c?from=github-finance) |
+| ↳ | Summer Analyst – FICC and Equities, Sales and Trading | Calgary, AB | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/1fc53a33-d709-4f5d-9ef7-cd572410d10d?from=github-finance) |
 | **BDO Canada** | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/180eb00f-b90f-47ce-8e92-6b5e7c9dc820?from=github-finance) |
 | **BMO** | Analyst – Capital Markets Treasury, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7c781170-c8a6-488c-89de-66d5b7c0868f?from=github-finance) |
 | ↳ | Analyst – Planning and Forecasting, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/4c186f9c-64bc-4c06-a92b-4b11939ec11e?from=github-finance) |
-| ↳ | Audit Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/29181ecc-ca38-4b80-8135-335ba3ad27f8?from=github-finance) |
-| ↳ | Credit Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/d36371ba-fa1f-4100-93b8-05ab960b59de?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 17 | 1 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 19 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 21 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 109 | 9 |
 | [Corporate Finance](#corporate-finance) | 20 | 2 |
@@ -48,10 +48,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Investment Banking & Capital Markets
 
-<sub>17 open roles</sub>
+<sub>19 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Investment Banking Summer Analyst | Toronto, ON | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/287706b4-7bf4-4202-ac8c-e77022e4875c?from=github-finance) |
+| ↳ | Summer Analyst – FICC and Equities, Sales and Trading | Calgary, AB | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/1fc53a33-d709-4f5d-9ef7-cd572410d10d?from=github-finance) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-finance) |
 | **BMO** | Investment Banking Analyst, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2028<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/26fea6f3-7f86-4f98-b7e9-9a46bf561829?from=github-finance) |
 | **CIBC** | Global Investment Banking Summer Analyst | Vancouver, BC | Summer 2028<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/18464ade-45ad-422b-aae4-d833935073f9?from=github-finance) |
