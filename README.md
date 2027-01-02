@@ -2,21 +2,21 @@
 
 # Canadian Finance Internships 2027
 
-Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **315 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 finance internships and co-ops in Canada, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **317 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 39 added in the past 7 days</sub>
+<sub>The newest 5 of 41 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Goldman Sachs** | Investment Banking Summer Analyst | Toronto, ON | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/287706b4-7bf4-4202-ac8c-e77022e4875c?from=github-finance) |
 | ↳ | Summer Analyst – FICC and Equities, Sales and Trading | Calgary, AB | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/1fc53a33-d709-4f5d-9ef7-cd572410d10d?from=github-finance) |
-| **BDO Canada** | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/180eb00f-b90f-47ce-8e92-6b5e7c9dc820?from=github-finance) |
-| **BMO** | Analyst – Capital Markets Treasury, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7c781170-c8a6-488c-89de-66d5b7c0868f?from=github-finance) |
-| ↳ | Analyst – Planning and Forecasting, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/4c186f9c-64bc-4c06-a92b-4b11939ec11e?from=github-finance) |
+| **BDO Canada** | Assurance, Co-op | Kitchener, ON<br>Windsor, ON<br><sub>+7 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/26a554b7-85d4-4c72-bc8c-889486a64d5a?from=github-finance) |
+| ↳ | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/180eb00f-b90f-47ce-8e92-6b5e7c9dc820?from=github-finance) |
+| ↳ | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Summer 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/a314d858-d6d4-427c-b20d-36aa71a6eda9?from=github-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 1 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 19 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 20 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 109 | 9 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 111 | 11 |
 | [Corporate Finance](#corporate-finance) | 19 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 72 | 15 |
 | [Risk & Compliance](#risk--compliance) | 55 | 5 |
@@ -105,11 +105,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Accounting, Audit & Tax
 
-<sub>109 open roles</sub>
+<sub>111 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **BDO Canada** | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/180eb00f-b90f-47ce-8e92-6b5e7c9dc820?from=github-finance) |
+| **BDO Canada** | Assurance, Co-op | Kitchener, ON<br>Windsor, ON<br><sub>+7 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/26a554b7-85d4-4c72-bc8c-889486a64d5a?from=github-finance) |
+| ↳ | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Fall 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/180eb00f-b90f-47ce-8e92-6b5e7c9dc820?from=github-finance) |
+| ↳ | Financial Reporting & Insights, Co-op | Kitchener, ON<br>Guelph, ON<br><sub>+1 more</sub> | Summer 2027<br><sub>4 or 8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/a314d858-d6d4-427c-b20d-36aa71a6eda9?from=github-finance) |
 | **BMO** | Audit Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/29181ecc-ca38-4b80-8135-335ba3ad27f8?from=github-finance) |
 | ↳ | Finance Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/cd4ba441-a410-4ded-a562-5e203965eb20?from=github-finance) |
 | ↳ | Valuation Product Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/d2cecce9-de68-4101-ab3f-921d4509bc50?from=github-finance) |
